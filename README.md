@@ -1,22 +1,16 @@
 # Hi, I'm MBM Rana 👋
 
-Self-hosted enthusiast from Pakistan, building **DeraDeck** — my own Docker stack for home automation, monitoring, and media. *Self-hosted. Self-owned.*
+I'm a self-hosting enthusiast exploring **Docker**, **Linux**, and **AI** — and eager to learn programming languages along the way.
 
-## 🔧 What I'm building
+## 🔧 Interests
 
-- **DeraDeck Uptime Tracker** — custom uptime monitoring with alerts, incident history, and a dead-man's switch heartbeat
-- **WaterGuard** — smart water pump & geyser control with guaranteed auto-off safety
-- **DeraDeck stack** — 39 self-hosted services on my own server, no subscriptions, full control
+- Self-hosting my own services
+- Docker & containers
+- Linux systems
+- Artificial intelligence
+- Learning to code, one project at a time
 
-## 🛠️ Tech I work with
+## 🌱 Currently
 
-- Docker & Docker Compose
-- Python
-- Linux (Ubuntu, ARM)
-- Traefik, Authelia, Tailscale/WireGuard
-- Home automation & IoT
-
-## 🌱 Currently learning
-
-- Git & GitHub workflows
-- Building in the open, one service at a time
+- Beginner on GitHub, learning Git & GitHub workflows
+- Experimenting, breaking things, and fixing them
